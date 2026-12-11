@@ -1,6 +1,6 @@
 # Sistema de Gestión — Hospital Regional (Consola en Python)
 
-Proyecto desarrollado para la asignatura de **Tecnologías de la Información (UTXI)**, enfocado en la simulación de procesos operativos de un **Hospital Regional** mediante estructuras de datos y algoritmos de ordenamiento construidos desde cero en Python.
+Proyecto desarrollado para la asignatura de **Estructura de Datos**, enfocado en la simulación de procesos operativos de un **Hospital Regional** mediante algoritmos de ordenamiento construidos desde cero en Python.
 
 ---
 
